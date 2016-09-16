@@ -1,4 +1,4 @@
-# Graphiks2D #  
+# Graphiks2D  
 
 Graphiks2D is a library with the goal of making games easier to develop. Graphiks2D accomplishes this by handling a lot of the heavy work that every game uses, but not every developer wants to rewrite for every game.
 
